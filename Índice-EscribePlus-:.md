@@ -1,4 +1,3 @@
-# EscribePlus Wiki
 
 Estructura de la documentacion
 
