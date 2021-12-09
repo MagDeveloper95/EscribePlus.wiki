@@ -1,5 +1,3 @@
-# Información general 
-
 Bienvenido a EscribePlus. Estamos encantados de que encuentres esta wiki útil y con recursos. en la siguiente tabla veréis información general sobre nuestra gestión y organización como equipo.
 
 Onboarding resources:
