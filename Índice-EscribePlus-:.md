@@ -1,5 +1,5 @@
 
-Estructura de la documentacion
+Estructura de la documentación: 
 
 |  **TEMA**                                             | DESCRIPCIÓN                                                  |
 | ----------------------------------------------------- | ------------------------------------------------------------ | 
