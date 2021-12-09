@@ -1,5 +1,3 @@
-# EscribePlus Team Structure
-
 **Tamaño total del equipo**: [4]
 
 | Rol                | Nombre | Email   |
