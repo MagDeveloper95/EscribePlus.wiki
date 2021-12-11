@@ -4,6 +4,8 @@ Antes de comenzar a programar el equipo de desarrollo durante los primeros daily
 
 ![](https://media.discordapp.net/attachments/808323645323083808/918581365274992680/unknown.png)
 
+En el siguiente ejemplo vamos a ver los casos de uso de nuestra aplicación en la que primero te registras o te logueas y una vez dentro ya podrías acceder al menú principal donde podríamos editar y acceder al resto de pantallas o modales.
+
 # Modelo de casos de uso EscribePlus
 ![](https://cdn.discordapp.com/attachments/808323645323083808/919275838665551902/EscribePlus.png)
 
