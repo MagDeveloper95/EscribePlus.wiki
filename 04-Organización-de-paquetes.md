@@ -3,3 +3,7 @@ Durante este proyecto hemos seguido la estructura de **MODELO-CONTROLADOR** y la
 ![](https://cdn.discordapp.com/attachments/808323645323083808/919641996690329630/Untitled_Workspace.png)
 
 Para este proyecto, hemos utilizado el modelo de estructuración de Maven Repository, lo cual nos permite una organización y estructuración eficiente de nuestros packages.
+
+En nuestra rama de RESOURCES, se almacena todas nuestras vistas (escenas), imágenes y diseños CSS.
+
+En la rama JAVA, encontraremos todo el código del proyecto separado en controladores de las vistas, nuestros Utils y nuestro modelo en el cual se incluye DAOs y objetos con las interfaces respectivas de cada uno.
