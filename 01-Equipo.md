@@ -3,7 +3,7 @@
 | Rol                | Nombre | Email   |
 | ------------------ | ------ | ------- |
 | SMaster/Developer  | Miguel Ángel García Mérida | garciameridamiguelangel@gmail.com |
-| Developer          | Juan Francisco Aguilar Sánchez| juanfranciscoaguilarsanchez@gmail.comº |
+| Developer          | Juan Francisco Aguilar Sánchez| juanfranciscoaguilarsanchez@gmail.com |
 | Developer          | Miguel Ángel Pérez Palma | [Email] |
 | Developer          | Adrián| [Email] |
 
