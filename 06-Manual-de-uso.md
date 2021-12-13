@@ -3,10 +3,10 @@ en primer lugar tendríamos una pantalla que realmente haría la función de dos
 de todo, y sobre la que el Css cumple su papel.
 
 ### LOGUEO Y REGISTRO
-![](https://drive.google.com/file/d/15qg-TgeULyxL-qypz4GLbb1EvSte_Zyk/view?usp=sharing)
+![](https://cdn.discordapp.com/attachments/770749347750739999/919850735359893504/loge.jpg)
 ### PANTALLA PRINCIPAL LIBROS
-![](https://drive.google.com/file/d/1rSmUssvWF-vuC1hJHHeFuZq7KIIwl62V/view?usp=sharing)
+![](https://media.discordapp.net/attachments/770749347750739999/919850735867408415/mainC.jpg?width=782&height=595)
 ### PANTALLA PRINCIPAL CAPÍTULOS
-![](https://drive.google.com/file/d/1jaroE9KXEu6y0dzYlLnweGMaXPsbGVo9/view?usp=sharing)
+![](https://media.discordapp.net/attachments/770749347750739999/919850735603179521/CAP.jpg?width=616&height=595)
 ### ESCRIBIR
 ![](https://drive.google.com/file/d/1jaroE9KXEu6y0dzYlLnweGMaXPsbGVo9/view?usp=sharing)
