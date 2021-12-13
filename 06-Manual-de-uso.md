@@ -3,7 +3,7 @@ en primer lugar tendríamos una pantalla que realmente haría la función de dos
 de todo, y sobre la que el Css cumple su papel.
 
 ### LOGUEO Y REGISTRO
-![](https://cdn.discordapp.com/attachments/770749347750739999/919850735359893504/loge.jpg)
+![](https://cdn.discordapp.com/attachments/913720028438888458/920034792907628605/Captura_de_pantalla_2021-12-13_202856.png)
 
 1) Es el paso de acceso con tu cuenta introduciendo email y contraseña correctamente.
 2) Corresponde con el Registro que contaría con nombre, email y contraseña.
