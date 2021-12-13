@@ -20,7 +20,7 @@
 ## Reparto de porcentaje de tareas
 | Nombre | Porcentaje de colaboración|
 | ------ | ------------------------- |
-| Miguel Ángel García Mérida | 42,5% |
-| Juan Francisco Aguilar Sánchez| 42,5% |
+| Miguel Ángel García Mérida | 42% |
+| Juan Francisco Aguilar Sánchez| 42% |
 | Miguel Ángel Pérez Palma | 5% |
-| Adrián Cordero Frías | 10% |
+| Adrián Cordero Frías | 11% |
