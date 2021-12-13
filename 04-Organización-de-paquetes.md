@@ -8,7 +8,7 @@ En nuestra rama de RESOURCES, se almacenan todas nuestras vistas (escenas), imá
 
 En la rama JAVA, encontraremos todo el código del proyecto separado en controladores de las vistas, nuestros Utils y nuestro modelo en el cual se incluye DAOs y objetos con las interfaces respectivas de cada uno.
 
-### FUNIONCES: 
+### FUNCIONES: 
 ![](https://cdn.discordapp.com/attachments/808323645323083808/919642992862699552/EscribePlus_funciones.jpg)
 
 ### CONSTRUCTORES:
