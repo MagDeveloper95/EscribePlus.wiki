@@ -7,3 +7,5 @@ Para este proyecto, hemos utilizado el modelo de estructuración de Maven Reposi
 En nuestra rama de RESOURCES, se almacenan todas nuestras vistas (escenas), imágenes y diseños CSS.
 
 En la rama JAVA, encontraremos todo el código del proyecto separado en controladores de las vistas, nuestros Utils y nuestro modelo en el cual se incluye DAOs y objetos con las interfaces respectivas de cada uno.
+
+![](https://cdn.discordapp.com/attachments/808323645323083808/919642992862699552/EscribePlus_funciones.jpg)
